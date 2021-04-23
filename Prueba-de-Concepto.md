@@ -1,6 +1,6 @@
 # Prueba de Concepto
 
-![](https://github.com/fbritez/consorcio-unido/blob/main/united-consortium-doc/use-cases-sources/proo-of-concepts.png)]
+![](https://github.com/fbritez/consorcio-unido/blob/main/united-consortium-doc/use-cases-sources/proof-of-concepts.png)
 
 ##  Ver consorcios
 `Como administrador quiero poder ver mis consorcios`
