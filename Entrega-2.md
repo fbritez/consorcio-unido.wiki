@@ -34,3 +34,7 @@ El administrador puede dar por finalizada la carga de gastos dentro de una expen
 `Como administrador quiero poder crear gastos especificos para algunos miembros particulares del consorcio`
 
 El administrador puede crear gastos particulares a determinados miembros del consorcio que solo seran liquidados a ellos. 
+
+`Como administrador copiar los gastos de una expensas para generar una nueva expensa para otro mes`
+
+El administrador puede copiar una expensa que ya este liquidada para crear una nueva con los mismos gastos de la expensa liquidada
