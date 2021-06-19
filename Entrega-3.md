@@ -10,6 +10,12 @@
 
 Los usuarios pueden ver una lista con todas las novedades de un consorcio.
 
+## Recibir novedades por mail
+
+`Como usuario recibir mail con avisos de lo que pasa en el sistema`
+
+Los usuarios reciben mails cuando son agregados a un consorcio y cuando hay una liquidación nueva disponible
+
 ## Agregar novedades en el tablero de novedades
 
 `Como Administrador quiero poder agregar posteos en el tablero de novedades`
